@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YAZN3R // РАТЬ 757 — Официальный сайт</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚔️</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Russo+One&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050304;--c:rgba(24,10,10,.78);--b:rgba(255,130,40,.28);--f:#ff3b00;--g:#ffcf6b;--r:#b80012;--t:#f6ebe3;--m:#b8a298}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font-family:'Montserrat',sans-serif;overflow-x:hidden;line-height:1.55}
+#fx{position:fixed;inset:0;z-index:0;pointer-events:none}
+.bg-glow{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(circle at 50% 0%,rgba(255,70,10,.24),transparent 45%),radial-gradient(circle at 15% 75%,rgba(170,0,15,.22),transparent 45%),radial-gradient(circle at 85% 70%,rgba(255,150,0,.14),transparent 45%)}
+#cur{position:fixed;width:10px;height:10px;border-radius:50%;background:var(--g);box-shadow:0 0 18px var(--f);pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .15s,height .15s}
+@media(pointer:coarse){#cur{display:none}}
+/* Ticker */
+.tick{position:fixed;top:0;left:0;right:0;z-index:120;height:30px;background:linear-gradient(90deg,#1d0000,#580000,#1d0000);border-bottom:1px solid rgba(255,80,40,.5);overflow:hidden;white-space:nowrap;font-weight:900;font-size:11px;letter-spacing:2px;display:flex;align-items:center}
+.tick span{display:inline-block;animation:mq 22s linear infinite;color:var(--g)}
+.tick b{color:#ff2a1a}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* Header */
+header{position:fixed;top:30px;left:0;right:0;z-index:110;display:flex;justify-content:space-between;align-items:center;padding:12px 26px;background:rgba(5,3,4,.78);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,120,40,.18)}
+.logo{font-family:'Russo One',sans-serif;font-size:1.3rem;color:#fff;text-decoration:none;letter-spacing:2px}
+.logo b{color:var(--f);text-shadow:0 0 12px var(--f)}
+nav{display:flex;gap:10px;align-items:center}
+nav a{color:var(--t);text-decoration:none;font-weight:800;font-size:.82rem;padding:7px 13px;border-radius:999px;transition:.2s}
+nav a:hover{color:var(--g);background:rgba(255,100,20,.14)}
+.yt{background:linear-gradient(135deg,#ff1a1a,#8a0000);color:#fff!important;box-shadow:0 0 18px rgba(255,0,0,.45)}
+@media(max-width:840px){nav a:not(.yt){display:none}}
+/* Hero */
+.hero{position:relative;min-height:96vh;display:flex;align-items:center;justify-content:center;padding:120px 22px 70px;text-align:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:-1;background:url('angel.jpg') center 20%/cover no-repeat;opacity:.65;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,3,4,.72) 0%,rgba(18,6,6,.6) 55%,var(--bg) 100%)}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,70,20,.15);border:1px solid var(--b);color:var(--g);padding:6px 18px;border-radius:999px;font-weight:900;font-size:.76rem;letter-spacing:2px;margin-bottom:16px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--f);box-shadow:0 0 10px var(--f);display:inline-block;animation:pl 1.3s infinite}
+@keyframes pl{50%{opacity:.3;transform:scale(1.3)}}
+.hero h1{font-family:'Russo One',sans-serif;font-size:clamp(3.2rem,9vw,7.2rem);line-height:.92;letter-spacing:3px;background:linear-gradient(180deg,#fff 0%,#ffd58a 42%,#ff3a00 92%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 8px 35px rgba(255,60,0,.45))}
+.hsub{font-family:'Russo One',sans-serif;color:var(--g);letter-spacing:4px;font-size:clamp(.95rem,2.4vw,1.35rem);margin:10px 0 18px}
+.hquote{display:inline-block;font-size:1.08rem;font-weight:700;color:#f2dcd2;background:rgba(0,0,0,.62);border:1px solid var(--b);padding:12px 24px;border-radius:16px;margin-bottom:14px}
+.hwarn{font-weight:900;color:#ff5444;letter-spacing:1px;margin-bottom:24px;font-size:.92rem}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:900;text-decoration:none;font-size:.94rem;transition:.22s}
+.b-red{background:linear-gradient(135deg,#ff2a00,#990000);color:#fff;box-shadow:0 10px 32px rgba(255,30,0,.5)}
+.b-red:hover{transform:translateY(-4px) scale(1.03)}
+.b-steam{background:linear-gradient(135deg,#1b2838,#2a475e);border:1px solid #66c0f4;color:#c7d5e0}
+.b-steam:hover{transform:translateY(-4px);box-shadow:0 0 25px rgba(102,192,244,.45)}
+.b-gold{background:rgba(255,180,60,.12);border:1px solid var(--b);color:var(--g)}
+.b-gold:hover{background:rgba(255,180,60,.24);transform:translateY(-4px)}
+/* Marquee */
+.mq{overflow:hidden;white-space:nowrap;padding:13px 0;background:linear-gradient(90deg,#180505,#2a0a05,#180505);border-top:1px solid var(--b);border-bottom:1px solid var(--b);font-family:'Russo One',sans-serif;font-size:1.02rem;color:var(--g);letter-spacing:3px}
+.mq div{display:inline-block;animation:mq 20s linear infinite}
+.mq.rev div{animation-direction:reverse;color:#ff6b4a}
+/* Bento Main */
+main{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:54px 20px 80px}
+.sec-tag{color:var(--f);font-weight:900;font-size:.76rem;letter-spacing:3px;margin-bottom:6px}
+.sec-title{font-family:'Russo One',sans-serif;font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:24px}
+.sec-title span{color:var(--g)}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-bottom:56px}
+.card{background:var(--c);border:1px solid var(--b);border-radius:22px;padding:24px;position:relative;overflow:hidden;transition:.25s;backdrop-filter:blur(8px)}
+.card:hover{border-color:var(--g);box-shadow:0 16px 44px rgba(255,70,10,.22)}
+.c-7{grid-column:span 7}.c-5{grid-column:span 5}.c-4{grid-column:span 4}.c-6{grid-column:span 6}.c-12{grid-column:span 12}
+@media(max-width:860px){.c-7,.c-5,.c-4,.c-6{grid-column:span 12}}
+.card h3{font-family:'Russo One',sans-serif;font-size:1.25rem;margin-bottom:10px;color:#fff}
+.card p{font-size:.92rem;color:#dccbc2;margin-bottom:10px}
+.card p b{color:var(--g)}
+.angel-img{width:100%;border-radius:14px;border:2px solid var(--g);box-shadow:0 0 35px rgba(255,90,10,.35);display:block;margin-bottom:12px}
+/* Lore / Секта */
+.lore-block{background:linear-gradient(155deg,rgba(30,6,6,.94),rgba(6,2,4,.98));border:1px solid rgba(255,40,40,.35);border-radius:24px;padding:30px}
+.lore-act{margin-bottom:24px;padding-bottom:20px;border-bottom:1px dashed rgba(255,80,40,.25)}
+.lore-act:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+.lore-act h4{font-family:'Russo One',sans-serif;color:#ff4a3a;font-size:1.15rem;letter-spacing:1px;margin-bottom:10px}
+.lore-act p{color:#dec8bf;font-size:.92rem;line-height:1.65}
+.lore-quote{font-family:Consolas,monospace;color:var(--g);background:rgba(0,0,0,.55);border-left:3px solid var(--f);padding:10px 14px;border-radius:0 10px 10px 0;margin:12px 0;font-size:.88rem}
+/* Savva */
+.savva{background:radial-gradient(circle at 50% 30%,rgba(180,0,0,.42),rgba(14,3,3,.96) 75%);border:2px dashed var(--f);text-align:center;padding:34px 22px}
+.savva h2{font-family:'Russo One',sans-serif;font-size:clamp(2.2rem,6vw,3.8rem);color:#ff2a1a;text-shadow:0 0 24px #ff0000;letter-spacing:4px;margin-bottom:8px}
+.savva p{max-width:640px;margin:0 auto 18px;color:#e8c5c0}
+.sbtn{padding:14px 32px;border-radius:999px;border:none;cursor:pointer;background:linear-gradient(135deg,#ff1a1a,#7a0000);color:#fff;font-weight:900;font-size:1rem;box-shadow:0 0 28px rgba(255,0,0,.5);transition:.15s}
+.sbtn:active{transform:scale(.95)}
+.scount{margin-top:12px;font-family:'Russo One',sans-serif;font-size:1.2rem;color:var(--g)}
+.shake{animation:shk .35s linear}
+@keyframes shk{0%,100%{transform:translate(0)}25%{transform:translate(-6px,4px) rotate(-1deg)}50%{transform:translate(6px,-4px) rotate(1deg)}75%{transform:translate(-4px,-3px)}}
+/* Terminal */
+.term{background:#060405;border:1px solid var(--b);border-radius:16px;padding:20px;font-family:Consolas,monospace;font-size:.88rem;color:#ffb870;line-height:1.75}
+.term .p{color:var(--f);font-weight:900}
+footer{text-align:center;padding:36px 20px 60px;border-top:1px solid var(--b);color:var(--m);font-size:.86rem}
+footer a{color:var(--g);text-decoration:none;font-weight:800}
+</style>
+</head>
+<body>
+
+<div id="cur"></div>
+<canvas id="fx"></canvas>
+<div class="bg-glow"></div>
+
+<div class="tick">
+  <span>🔥 YOUTUBE: @YAZN3R 🔥 &nbsp;///&nbsp; <b>САВВА ЛОХ</b> &nbsp;///&nbsp; РАТЬ 757 &nbsp;///&nbsp; STEAM: /ID/YAZNER/ &nbsp;///&nbsp; АРХИВ СЕКТЫ ПЛАМЕНИ &nbsp;///&nbsp; 🔥 YOUTUBE: @YAZN3R 🔥 &nbsp;///&nbsp; <b>САВВА ЛОХ</b> &nbsp;///&nbsp; РАТЬ 757 &nbsp;///&nbsp; STEAM: /ID/YAZNER/ &nbsp;///&nbsp; АРХИВ СЕКТЫ ПЛАМЕНИ &nbsp;///&nbsp;</span>
+</div>
+
+<header>
+  <a href="#" class="logo">YAZN3R<b>.</b></a>
+  <nav>
+    <a href="#about">Манифест</a>
+    <a href="#games">Игры</a>
+    <a href="#lore">Лор Секты</a>
+    <a href="#savva">Савва</a>
+    <a href="#links">Связь</a>
+    <a class="yt" href="https://www.youtube.com/@yazn3r" target="_blank" rel="noopener">▶ @yazn3r</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div>
+    <div class="badge"><i></i> РАТЬ 757 • ОФИЦИАЛЬНЫЙ ХАБ</div>
+    <h1>YAZN3R</h1>
+    <div class="hsub">АНГЕЛ ПЛАМЕНИ • ОГОНЬ • ДОМИНАЦИЯ</div>
+    <div class="hquote">«Пламя не прощает слабости. Рать 757 — навсегда.»</div>
+    <div class="hwarn">⚠️ ОФИЦИАЛЬНО: САВВА ЛОХ ⚠️</div>
+    <div class="btns">
+      <a class="btn b-red" href="https://www.youtube.com/@yazn3r" target="_blank" rel="noopener">▶ YouTube @yazn3r</a>
+      <a class="btn b-steam" href="https://steamcommunity.com/id/yazner/" target="_blank" rel="noopener">🎮 Steam /id/yazner</a>
+      <a class="btn b-gold" href="#games">⚔️ Во что играю</a>
+    </div>
+  </div>
+</section>
+
+<div class="mq"><div>YOUTUBE.COM/@YAZN3R /// РАТЬ 757 /// САВВА ЛОХ /// STEAMCOMMUNITY.COM/ID/YAZNER /// DOTA 2 /// CS2 /// MINECRAFT /// FORTNITE /// YOUTUBE.COM/@YAZN3R /// РАТЬ 757 /// САВВА ЛОХ /// STEAMCOMMUNITY.COM/ID/YAZNER /// DOTA 2 /// CS2 /// MINECRAFT /// FORTNITE ///</div></div>
+
+<main>
+  <div class="sec-tag" id="about">// ЛИЧНОЕ ДЕЛО №757</div>
+  <h2 class="sec-title">МАНИФЕСТ <span>YAZN3R</span></h2>
+
+  <div class="bento">
+    <div class="card c-7">
+      <h3>КТО ТАКОЙ YAZN3R?</h3>
+      <p><b>YAZN3R (yazner)</b> — это не просто ник, а броня и стиль жизни. Я иду через огонь и тьму с мечом ангела, не оглядываясь на хейтеров. <b>Рать 757</b> — наш клан, наш кодекс и наша скорость.</p>
+      <p>Каждое видео на канале <b>@yazn3r</b> — это заряд адреналина, хоррор-атмосфера, катки и чистый движ. Я не играю по чужим правилам: я задаю темп и забираю своё.</p>
+      <p><b>Кодекс YAZN3R:</b><br>
+      1. Скорость решает всё — не тормози.<br>
+      2. В любой катке иди до конца и тащи клатч.<br>
+      3. Свет и пламя не прощают слабости.<br>
+      4. Помни, что скрывается в архивах секты (читай ниже).</p>
+    </div>
+    <div class="card c-5" style="text-align:center">
+      <img class="angel-img" src="angel.jpg" alt="YAZN3R Ангел" onerror="this.style.minHeight='280px';this.style.background='linear-gradient(135deg,#2a0808,#120405)'">
+      <h3>АНГЕЛ ВОЗМЕЗДИЯ</h3>
+      <p>Символ силы, огня и дисциплины. <b>Рать 757</b> навсегда.</p>
+    </div>
+  </div>
+
+  <div class="sec-tag" id="games">// ИГРОВОЙ ПРОФИЛЬ</div>
+  <h2 class="sec-title">ВО ЧТО Я <span>ИГРАЮ</span></h2>
+  <div class="bento">
+    <div class="card c-12">
+      <div class="ggrid">
+        <div class="gcard"><div class="ico">⚔️</div><h4>DOTA 2</h4><span>MOBA • 5v5 • Ранг • Клатчи и доминация на линии</span></div>
+        <div class="gcard"><div class="ico">🔫</div><h4>COUNTER-STRIKE 2</h4><span>FPS • AWP / AK-47 • Прицел, реакция, Premier</span></div>
+        <div class="gcard"><div class="ico">⛏️</div><h4>MINECRAFT</h4><span>Выживание • Хардкор • Стройки, редстоун, PVP</span></div>
+        <div class="gcard"><div class="ico">🌪️</div><h4>FORTNITE</h4><span>Battle Royale • Билды, эдиты, агрессивный темп</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ЛОР СЕКТЫ -->
+  <div class="sec-tag" id="lore">// АРХИВ СЕКТЫ ПЛАМЕНИ</div>
+  <h2 class="sec-title">ИСТОРИЯ <span>СЕКТАНТОВ</span></h2>
+  <div class="bento">
+    <div class="card c-12 lore-block">
+      <p><b>Внимание:</b> материалы ниже — реконструкция событий, связанных с культом «Секта Пламени». Если ты смотрел видео на канале <b>@yazn3r</b>, ты знаешь, что за ритуалами стояло нечто большее, чем просто фанатики.</p>
+
+      <div class="lore-act">
+        <h4>АКТ I. ПРОБУЖДЕНИЕ В ПЕПЛЕ</h4>
+        <p>Всё началось с шёпота в подвалах старого города. Группа адептов верила, что огонь очищает души, а пепел хранит память павших. Они называли себя «Сектой Пламени» и ждали прихода Ангела Возмездия — того, кто поведёт их сквозь тьму.</p>
+        <div class="lore-quote">«Мы не сжигаем — мы возвращаем свету то, что он потерял.» — из допроса адепта №12</div>
+      </div>
+
+      <div class="lore-act">
+        <h4>АКТ II. ПЕЧАТЬ РАТЬ 757</h4>
+        <p>Когда ритуалы вышли из-под контроля, на их след вышла <b>Рать 757</b>. Легенда гласит, что именно тогда yazner заключил сделку с пламенем: его меч получил силу ангела, а сам он стал ходячим проклятием для любого культа.</p>
+        <p>Сектанты пытались спрятаться за стенами, но огонь находил их даже под землёй. С тех пор в архивах остались только обрывки фраз и выжженные страницы.</p>
+      </div>
+
+      <div class="lore-act">
+        <h4>АКТ III. ЧТО БУДЕТ ДАЛЬШЕ</h4>
+        <p>Говорят, часть адептов выжила и перенесла свои обряды в цифровые сети — в тёмные комнаты, на закрытые сервера и в старые игры. Они всё ещё ждут своего часа.</p>
+        <p><b>Продолжение истории — в новых видео на канале <a href="https://www.youtube.com/@yazn3r" target="_blank" style="color:var(--g)">@yazn3r</a>.</b> Следи за эфиром, если хочешь узнать, чем закончится охота.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-tag">// ОФИЦИАЛЬНОЕ ЗАЯВЛЕНИЕ</div>
+  <h2 class="sec-title">БЛОК <span>САВВЫ</span></h2>
+  <div class="bento">
+    <div class="card c-12 savva" id="savva">
+      <h2>САВВА ЛОХ</h2>
+      <p>Этот блок увековечивает неоспоримый факт: <b>Савва — лох</b>, а YAZN3R — легенда. Жми на кнопку, чтобы поставить подпись под этим заявлением.</p>
+      <button class="sbtn" id="sBtn">ПОДТВЕРДИТЬ: САВВА ЛОХ</button>
+      <div class="scount" id="sCnt">Подтверждений: 757</div>
+    </div>
+  </div>
+
+  <div class="sec-tag" id="links">// ПЛОЩАДКИ И СВЯЗЬ</div>
+  <h2 class="sec-title">МОИ <span>ССЫЛКИ</span></h2>
+  <div class="bento">
+    <div class="card c-6">
+      <h3>▶ YOUTUBE @YAZN3R</h3>
+      <p>Все свежие видео, нарезки, хорроры и движ на канале. Подписывайся и жми колокольчик.</p>
+      <a class="btn b-red" href="https://www.youtube.com/@yazn3r" target="_blank" rel="noopener">ОТКРЫТЬ @yazn3r</a>
+    </div>
+    <div class="card c-6">
+      <h3>🎮 STEAM PROFILE</h3>
+      <p>Dota 2, CS2 и другие тайтлы. Добавляй в друзья и залетай на катку.</p>
+      <a class="btn b-steam" href="https://steamcommunity.com/id/yazner/" target="_blank" rel="noopener">STEAMCOMMUNITY.COM/ID/YAZNER</a>
+    </div>
+    <div class="card c-12">
+      <div class="term">
+        <div><span class="p">root@yazner:~#</span> whoami</div>
+        <div>yazner // рать 757 // статус: АНГЕЛ ПЛАМЕНИ</div>
+        <div><span class="p">root@yazner:~#</span> check savva</div>
+        <div>САВВА: ЛОХ (100% ПОДТВЕРЖДЕНО)</div>
+        <div><span class="p">root@yazner:~#</span> cult --status</div>
+        <div>СЕКТА ПЛАМЕНИ: АРХИВИРОВАНО. ОХОТА ПРОДОЛЖАЕТСЯ.</div>
+     </div>
+    </div>
+  </div>
+</main>
+
+<div class="mq rev"><div>САВВА ЛОХ /// YOUTUBE @YAZN3R /// РАТЬ 757 /// СЕКТА ПЛАМЕНИ /// STEAM /ID/YAZNER /// YOUTUBE @YAZN3R /// САВВА ЛОХ /// РАТЬ 757 /// СЕКТА ПЛАМЕНИ /// STEAM /ID/YAZNER ///</div></div>
+
+<footer>
+  <b>YAZN3R • РАТЬ 757</b> • <a href="https://www.youtube.com/@yazn3r" target="_blank" rel="noopener">YouTube @yazn3r</a> • <a href="https://steamcommunity.com/id/yazner/" target="_blank" rel="noopener">Steam</a> • Савва лох
+</footer>
+
+<script>
+const cur=document.getElementById('cur');
+addEventListener('mousemove',e=>{cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px';});
+
+document.querySelectorAll('.card,.gcard').forEach(el=>{
+  el.addEventListener('mousemove',e=>{
+    const r=el.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+    el.style.transform=`perspective(800px) rotateX(${y*-5}deg) rotateY(${x*5}deg) translateY(-2px)`;
+  });
+  el.addEventListener('mouseleave',()=>{el.style.transform='';});
+});
+
+let cnt=757;
+const sBtn=document.getElementById('sBtn'), sCnt=document.getElementById('sCnt');
+sBtn.addEventListener('click',()=>{
+  cnt++;
+  sCnt.textContent='Подтверждений: '+cnt+' (САВВА ЛОХ!)';
+  document.getElementById('savva').classList.add('shake');
+  setTimeout(()=>document.getElementById('savva').classList.remove('shake'),380);
+});
+
+const cvs=document.getElementById('fx'), ctx=cvs.getContext('2d');
+let W,H,pts=[];
+function rz(){W=cvs.width=innerWidth;H=cvs.height=innerHeight;}
+rz(); addEventListener('resize',rz);
+for(let i=0;i<60;i++) pts.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.5,vy:Math.random()*1.1+.3,vx:(Math.random()-.5)*.4,a:Math.random()*.65+.2});
+(function draw(){
+  ctx.clearRect(0,0,W,H);
+  pts.forEach(p=>{
+    p.y-=p.vy; p.x+=p.vx; if(p.y<-10){p.y=H+10;p.x=Math.random()*W;}
+    const g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);
+    g.addColorStop(0,`rgba(255,195,80,${p.a})`);
+    g.addColorStop(1,'rgba(255,40,0,0)');
+    ctx.fillStyle=g; ctx.beginPath(); ctx.arc(p.x,p.y,p.r*4,0,Math.PI*2); ctx.fill();
+  });
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
